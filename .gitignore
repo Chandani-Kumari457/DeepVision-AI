@@ -1,0 +1,35 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Saved Models
+models/saved_models/
+
+# Generated Outputs
+outputs/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Dataset
+dataset/
+
+# Virtual Environment
+venv/
+
+# Outputs
+outputs/
+
+# Saved Models
+models/saved_models/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
